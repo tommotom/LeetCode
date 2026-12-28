@@ -22,7 +22,6 @@ impl Solution {
                 i += 3;
             }
         }
-        println!("{:?}", intervals);
         ans
     }
 }
